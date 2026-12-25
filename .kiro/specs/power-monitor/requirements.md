@@ -11,7 +11,7 @@ The project targets a 2–3 weekend scope. Its engineering goals are:
 - A documented, checksummed packet format tested on both sides of the link.
 - A verification plan that compares measurements against a digital multimeter using stated tolerances.
 
-The INA219 breakout has not been purchased yet, so the Host Tool includes a simulation mode, and the Firmware streams frames with a fault flag while no sensor is connected.
+The Host Tool includes a simulation mode, and the Firmware streams frames with a fault flag while no sensor is connected, so everything except the bench tests (V1–V5) can be run without an INA219.
 
 ## Glossary
 

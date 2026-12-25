@@ -454,7 +454,7 @@ The `ctypes`/hypothesis properties for the firmware logic (tasks 28–30) are op
     - _Requirements: 7.1, 7.2, 7.3_
 
 - [ ] 31. Hardware verification and report [Needs INA219]
-  - The user does the wiring and bench work. The agent computes results from the logged CSV with one-off commands (no new scripts in the repo) and writes `docs/verification_report.md`. A failing point is recorded and explained with the design's error budget, not fixed by tuning code.
+  - The user does the wiring and bench work. In every sub-task below, the user calculates each result first and writes its explanation. The agent then recomputes it from the logged CSV with one-off commands (no new agent-written scripts in the repo), compares, and helps format `docs/verification_report.md`. The working rules are in `.kiro/steering/bench-testing.md`. A failing point is recorded and explained with the design's error budget, not fixed by tuning code.
   - _Requirements: 17.1, 17.2, 17.3, 17.4, 17.5, 17.6, 17.7, 17.8, 17.9_
 
   - [ ] 31.1 [Needs INA219] Wire the sensor, smoke test, and record equipment
