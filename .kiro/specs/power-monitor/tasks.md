@@ -381,7 +381,7 @@ LinkMonitor (task 9) and the CLI (task 11) are in this slice because the pipelin
     - Explain in the report: what "static RAM" means (`.data` + `.bss`) and why the stack isn't included in that figure.
     - _Requirements: 16.1, 16.2_
 
-- [ ] 27. Checkpoint: the Uno streams Frames with no sensor attached
+- [x] 27. Checkpoint: the Uno streams Frames with no sensor attached
   - Ensure all tests pass, ask the user if questions arise.
   - The user flashes with `pio run -e uno -t upload` and runs `python -m power_monitor --port <PORT> --no-plot` for about 1 minute with no INA219 connected. Expected: Frames at 10 Hz with SENSOR_ERROR set and zero values, one `warning: SENSOR_ERROR set` line, 0 dropped Frames, 0 checksum errors (one startup device reset is possible).
   - _Requirements: 2.2, 2.3, 2.4, 8.1, 8.2, 8.3, 10.3, 10.4_
